@@ -15,7 +15,7 @@
 </p>
 
 <p><b>Navigation:</b><br/>
-<a href="#quick-start">Setup</a> · <a href="#features">Features</a> · <a href="#architecture--tech-stack">Architecture</a> · <a href="#core-screens">Screens</a> · <a href="#data-model">Data</a> · <a href="#roadmap">Roadmap</a> · <a href="#why-this-project-matters">Recruiter Notes</a>
+<a href="#quick-start">Setup</a> · <a href="#features">Features</a> · <a href="#architecture--tech-stack">Architecture</a> · <a href="#core-screens">Screens</a> · <a href="#screenshots">Screenshots</a> · <a href="#data-model">Data</a> · <a href="#roadmap">Roadmap</a> · <a href="#why-this-project-matters">Recruiter Notes</a>
 </p>
 
 <hr />
@@ -279,11 +279,26 @@ Add a license (MIT recommended) to clarify usage intent.
 
 ---
 
+## 📸 Screenshots
+
 <div align="center">
 
-### 📸 Screenshots (Coming Soon)
+<!-- NOTE: "admiin_approval.png" appears to have a spelling typo. Consider renaming to "admin_approval.png" in the repo; update references below if you do. -->
 
-<i>Add UI previews here (Home, Booking, Admin Dashboard) – helps recruiters quickly assess UX quality.</i>
+<table>
+	<tr>
+		<td align="center"><b>Signup</b><br/><img src="assets/screenshots/signup.png" alt="Signup Screen" width="220" /></td>
+		<td align="center"><b>User Login</b><br/><img src="assets/screenshots/user_login.png" alt="User Login Screen" width="220" /></td>
+		<td align="center"><b>Admin Login</b><br/><img src="assets/screenshots/admin_login.png" alt="Admin Login Screen" width="220" /></td>
+	</tr>
+	<tr>
+		<td align="center"><b>Service Types</b><br/><img src="assets/screenshots/service_type.png" alt="Service Type Selection Screen" width="220" /></td>
+		<td align="center"><b>Booking</b><br/><img src="assets/screenshots/booking.png" alt="Booking Form Screen" width="220" /></td>
+		<td align="center"><b>Admin Approval</b><br/><img src="assets/screenshots/admiin_approval.png" alt="Admin Booking Approval Screen" width="220" /></td>
+	</tr>
+</table>
+
+<sub>All screenshots captured from the current development build. UI / flow subject to refinement as roadmap features are implemented.</sub>
 
 </div>
 
